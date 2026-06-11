@@ -1,0 +1,6 @@
+The quick brown fox jumps over the lazy dog. This is a test file for UDP GBN reliable transmission. 
+We need to simulate Go-Back-N protocol with sliding window. The window size is 400 bytes. 
+Each packet size is between 40 and 80 bytes. Total 30 packets will be sent. 
+This system implements three-way handshake, dynamic timeout estimation, and cumulative acknowledgment. 
+StudentID verification is performed during connection establishment. 
+Random packet loss is simulated on server side. All events are logged with millisecond timestamps.
